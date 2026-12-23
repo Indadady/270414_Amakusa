@@ -1,8 +1,8 @@
-# 270414_Amakusa_Golf — 아마쿠사 골프 3박 4일 스마트 가이드북 (안내 초안)
+# 270414_Amakusa — 아마쿠사 골프 3박 4일 스마트 가이드북 (안내 초안)
 
 투어메이커 스마트 가이드북 안내 초안입니다. 금액·인원 정보는 화면에 넣지 않았습니다.
 
-- **배포 URL**: https://indadady.github.io/270414_Amakusa_Golf/
+- **배포 URL**: https://indadady.github.io/270414_Amakusa/
 - **카운터 슬러그 (`TM_GUIDEBOOK_SLUG`)**: `270414_Amakusa_Golf` (변경 금지)
 - **문서번호**: TM-270414-AMAKUSA
 - **기간**: 2027.04.14(수) ~ 04.17(토) · 3박 4일
